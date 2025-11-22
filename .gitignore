@@ -1,0 +1,28 @@
+# Dependances Node
+node_modules
+package-lock.json # Optionnel : certains préfèrent le garder, mais pour un repo perso d'apprentissage, tu peux l'ignorer pour éviter les conflits
+npm-debug.log
+yarn-error.log
+
+# Environnement & Securité (TRES IMPORTANT)
+.env
+.env.local
+
+# Hardhat - Compilation et Cache
+/cache
+/artifacts
+
+# TypeChain (Fichiers générés par TypeScript)
+/typechain
+/typechain-types
+
+# Rapports de couverture de code
+/coverage
+/coverage.json
+
+# Hardhat Ignition (Déploiements locaux)
+ignition/deployments/chain-31337
+
+# Fichiers Système (Mac/Windows)
+.DS_Store
+Thumbs.db
